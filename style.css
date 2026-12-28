@@ -1,0 +1,13 @@
+*{box-sizing:border-box}
+:root{color:#282b2a;background:#edf0ee;font-family:Arial,Helvetica,sans-serif;font-size:14px}
+body{margin:0}main{max-width:1080px;margin:0 auto;background:#fff;min-height:100vh;padding:24px 28px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:18px;border-bottom:1px solid #858e89}
+header img{object-fit:contain;max-width:28%;height:auto}h1{font-size:32px;letter-spacing:-.7px;margin:0 0 6px}
+.subtitle{margin:0 0 12px;color:#535d58}#status{font-size:12px;color:#535d58;margin:0}
+nav{display:flex;gap:0;margin:20px 0 25px;border-bottom:2px solid #47544c}nav button{flex:1;background:#f1f3f1;border:1px solid #aeb8af;padding:12px 8px;font:700 15px Arial;color:#333;cursor:pointer}nav button+button{border-left:0}nav button span{font-size:12px;font-weight:400;padding-left:7px}nav button.selected{background:#405248;color:#fff;border-color:#405248}
+h2{font-size:16px;margin:28px 0 10px;padding:8px 11px;background:#e8ede8;border-left:4px solid #506454}h3{font-size:16px;margin:0 0 8px}
+.summary{padding:16px 18px;border:1px solid #cbd2cb;line-height:1.55}.summary p{margin:6px 0}.summary strong{font-weight:700}
+.scroll{overflow-x:auto;margin:8px 0 12px}table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums;text-align:center;white-space:nowrap}td,th{padding:9px 7px;border:1px solid #c7cec8}th{background:#e5ebe5;font-weight:700}tbody tr:nth-child(even){background:#f7f8f6}td:first-child,th:first-child{text-align:left}td.date{background:#eef1ed;border-top:2px solid #9fa99e;font-weight:700}td.icon{font-size:24px;line-height:1}td.temp{font-weight:700}.cold{color:#275b99}.warm{color:#ad352b}.wet{background:#e7f2eb}.snow{background:#edf1f8}
+.note{font-size:12px;line-height:1.5;color:#535d58}.chart{border:1px solid #cbd2cb;background:#fff;padding:6px;margin-top:8px}.chart svg{width:100%;display:block;height:auto}.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;justify-content:center;margin:10px}.legend i{display:inline-block;width:22px;border-top:3px solid;margin-right:5px;vertical-align:middle}
+.warning{padding:12px;border:1px solid #b68b49;background:#fff4db;color:#604712;margin:10px 0}.models{font-size:12px;color:#45524a;line-height:1.5}footer{margin-top:32px;padding-top:12px;border-top:1px solid #abb3ad;font-size:11px;line-height:1.5;color:#5a625c}footer p{margin:4px 0}a{color:inherit}
+@media(max-width:600px){main{padding:14px 12px}h1{font-size:24px}.subtitle{font-size:12px}header img{max-width:25%}nav button{font-size:13px}nav button span{display:block;padding:4px 0 0}h2{font-size:14px}table{font-size:12px}td,th{padding:7px 5px}.detail{min-width:620px}.daily{min-width:490px}.summary{padding:12px}}

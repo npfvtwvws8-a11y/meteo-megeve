@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Météo Megève – Prévisions montagne</title>
+<meta name="description" content="Prévisions météorologiques multi-modèles pour Megève et Côte 2000, sur dix jours.">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<main>
+<header>
+<div><h1>Météo Megève</h1><p class="subtitle">Prévisions locales de montagne • Massif du Mont-Blanc</p><p id="status" role="status">Chargement des prévisions…</p></div>
+<img src="logo.png" width="154" height="91" alt="Météo Megève">
+</header>
+<nav aria-label="Altitude">
+<button id="tab0" class="selected" aria-pressed="true">Megève <span>1 100 m</span></button>
+<button id="tab1" aria-pressed="false">Côte 2000 <span>2 000 m</span></button>
+</nav>
+<div id="forecast" aria-live="polite"></div>
+<footer>
+<p><strong>Météo Megève – Théophile Paget</strong></p>
+<p>Prévisions expérimentales, sans validation locale systématique. Ne pas utiliser pour des décisions de sécurité en montagne. Consulter les bulletins officiels.</p>
+<p>Données <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0, transformées par Météo Megève) : MétéoSuisse, Météo-France, ECMWF, DWD, NOAA, CMC et UK Met Office. <a href="https://creativecommons.org/licenses/by/4.0/">Licence</a>.</p>
+</footer>
+</main>
+</body></html>
